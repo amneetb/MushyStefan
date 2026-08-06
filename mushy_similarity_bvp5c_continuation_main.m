@@ -1,6 +1,6 @@
-% MUSHY_SIMILARITY_BVP5C_MAIN
+% MUSHY_SIMILARITY_BVP5C_CONTINUATION_MAIN
 % Solve the reduced mush-region similarity BVP for a 1D mushy Stefan problem
-% with variable density using bvp4c.
+% with variable density using bvp5c.
 %
 % Governing similarity ODE after eliminating the mush velocity V(eta):
 %
